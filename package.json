@@ -1,0 +1,15 @@
+{
+  "name": "happybirthday-main",
+  "version": "1.0.0",
+  "description": "Create a beautiful, personalized birthday website for your loved one! This template includes animated pages, a countdown timer, photo galleries, and heartfelt messages.",
+  "main": "home.js",
+  "scripts": {
+    "start": "node home.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
+
